@@ -1,0 +1,8 @@
+This project demonstrates the use of the Support Vector Machine algorithm for weather condition 
+classification using data collected from the Open-Meteo API. Weather observations such as temperature, 
+humidity, surface pressure, and wind speed were used to classify weather conditions as either Warm or 
+Cool. Feature scaling played an important role because SVM is sensitive to the magnitude of input 
+features, and standardization improved the model's classification performance. The evaluation metrics 
+indicate that the model performs effectively for this binary classification problem. One advantage of the 
+SVM algorithm is its ability to achieve high accuracy for complex classification tasks. However, one 
+limitation is that training can become computationally expensive for very large datasets.

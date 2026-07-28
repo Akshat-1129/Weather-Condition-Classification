@@ -1,0 +1,11 @@
+Observation 1
+
+The SVM classifier successfully distinguishes between Cool and Warm weather conditions using meteorological features.
+
+Observation 2
+
+Feature scaling using StandardScaler improves the performance of the SVM classifier because SVM relies on distance calculations.
+
+Observation 3
+
+The confusion matrix shows that the classifier predicts most weather conditions correctly with only a few misclassifications.
